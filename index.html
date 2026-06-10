@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defensores da Água - O Jogo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="water-bg-overlay"></div>
+
+    <div class="game-container">
+        <header class="game-header">
+            <h1><i class="fa-solid fa-droplet animate-drop"></i> MISSÃO: MEIO AMBIENTE</h1>
+            <p>Suas escolhas diárias e políticas definem o futuro dos ecossistemas</p>
+        </header>
+
+        <section class="status-panel">
+            <div class="status-item">
+                <i class="fa-solid fa-droplet icon-water"></i>
+                <div class="status-info">
+                    <small>Água Global</small>
+                    <strong id="water-level">100%</strong>
+                </div>
+            </div>
+            <div class="status-item">
+                <i class="fa-solid fa-seedling icon-nature"></i>
+                <div class="status-info">
+                    <small>Biodiversidade</small>
+                    <strong id="nature-score">Bom</strong>
+                </div>
+            </div>
+        </section>
+
+        <main class="game-card-box">
+            
+            <div id="game-intro">
+                <h2>Torne-se o Guardião dos Recursos Hídricos</h2>
+                <p>A escassez de água afeta a fauna, a flora e a nossa própria sobrevivência. Gerencie os hábitos domésticos e enfrente crises globais equilibrando o consumo antes que as reservas cheguem a zero.</p>
+                <button id="btn-start" class="btn btn-action"><i class="fa-solid fa-play"></i> Iniciar Desafio</button>
+            </div>
+
+            <div id="game-play" class="hidden">
+                <div class="scen-badge">Cenário <span id="turn-indicator">1</span></div>
+                <h3 id="scenario-title">Carregando título...</h3>
+                <p id="scenario-text">Carregando descrição da crise...</p>
+                
+                <div class="options-container">
+                    <button class="btn btn-option" data-option="A" id="optA">Opção A</button>
+                    <button class="btn btn-option" data-option="B" id="optB">Opção B</button>
+                </div>
+            </div>
+
+            <div id="game-over" class="hidden">
+                <h2 id="game-over-title">Relatório da Missão</h2>
+                <p id="game-over-text"></p>
+                <button id="btn-restart" class="btn btn-action"><i class="fa-solid fa-rotate-left"></i> Jogar Novamente</button>
+            </div>
+
+        </main>
+
+        <footer class="game-footer">
+            <p>Cada gota conta. Conscientize-se sobre a escassez hídrica.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
